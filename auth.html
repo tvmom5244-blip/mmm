@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register</title>
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <main class="auth-page">
+        <div class="card">
+            <div class="card-side card-side--image" aria-hidden="true">
+                <div class="brand">
+                    <h2>Coffee</h2>
+                    <p>fresh, crafted &amp; cozy</p>
+                </div>
+
+                <!-- decorative coffee image gallery -->
+                <div class="coffee-gallery" aria-hidden="true">
+                    <figure class="cg cg-1">
+                        <img src="image/home-img-1.png" alt="Coffee cup" loading="lazy">
+                        <figcaption>Signature Brew</figcaption>
+                    </figure>
+
+                    <figure class="cg cg-2">
+                        <img src="image/home-img-2.png" alt="Coffee beans" loading="lazy">
+                        <figcaption>اسم قهوه</figcaption>
+                    </figure>
+
+                    <figure class="cg cg-3">
+                        <img src="image/home-img-3.png" alt="Latte art" loading="lazy">
+                        <figcaption>Latte Art</figcaption>
+                    </figure>
+
+                    <figure class="cg cg-4">
+                        <img src="image/menu-1.png" alt="Espresso" loading="lazy">
+                        <figcaption>Espresso</figcaption>
+                    </figure>
+
+                    <figure class="cg cg-5">
+                        <img src="image/menu-3.png" alt="Cold brew" loading="lazy">
+                        <figcaption>Cold Brew</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="card-side card-side--form">
+                <div class="form-wrap">
+                    <div class="tabs">
+                        <button class="tab active" data-target="login">Login</button>
+                        <button class="tab" data-target="register">Register</button>
+                    </div>
+
+                    <form id="login" class="form active" novalidate>
+                        <h3>Welcome back</h3>
+                        <p class="muted">Sign in to continue to Coffee</p>
+
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="you@domain.com" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Password</label>
+                            <div class="password-wrap">
+                                <input type="password" placeholder="Enter password" required>
+                                <button type="button" class="pass-toggle" aria-label="Toggle password"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+
+                        <button class="primary-btn">Sign in</button>
+
+                        <div class="or">or continue with</div>
+                        <div class="socials">
+                            <button type="button" class="social google" aria-label="Sign in with Google"><i class="fab fa-google"></i></button>
+                            <button type="button" class="social" aria-label="Sign in with Facebook"><i class="fab fa-facebook-f"></i></button>
+                        </div>
+                    </form>
+
+                    <form id="register" class="form" novalidate>
+                        <h3>Create an account</h3>
+                        <p class="muted">Start your journey with a fresh cup</p>
+
+                        <div class="input-group">
+                            <label>Full name</label>
+                            <input type="text" placeholder="Your name" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="you@domain.com" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Password</label>
+                            <div class="password-wrap">
+                                <input type="password" placeholder="Choose a password" required>
+                                <button type="button" class="pass-toggle" aria-label="Toggle password"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+
+                        <button class="primary-btn">Create account</button>
+
+                        <p class="muted small">By creating an account you agree to our <a href="#">Terms</a> and <a href="#">Privacy</a>.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <a href="index.html" class="back-home" aria-label="Back to site">← Back to site</a>
+    </main>
+
+    <!-- Firebase config (paste your project config here) -->
+    <script src="js/firebase-config.js"></script>
+    <!-- Firebase compat SDKs for simple client-side Google Sign-In -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="js/firebase-auth.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
